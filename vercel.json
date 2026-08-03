@@ -1,0 +1,12 @@
+{
+  "buildCommand": "cd omnisell && npm run build",
+  "outputDirectory": "omnisell/dist",
+  "installCommand": "cd omnisell && npm install",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
